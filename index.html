@@ -227,7 +227,7 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: 14px; }
     <aside class="glass stats rise d2" aria-label="Highlights">
       <div class="stat"><strong>3rd</strong><span>globally (team), STIR 2026, MICCAI EndoVis</span></div>
       <div class="stat"><strong>10+</strong><span>point trackers benchmarked under a 200 ms budget</span></div>
-      <div class="stat"><strong>8</strong><span>orchestrated agents in the CogAIt tutor</span></div>
+      <div class="stat"><strong>3</strong><span>CogAIt dashboards for students, lecturers and administrators</span></div>
       <div class="stat"><strong>1,986</strong><span>road images merged for pothole detection</span></div>
       <div class="foot"><span>CGPA 8.22</span><span>JEE 99.363 percentile</span><span>2nd nationally, Strategy Wiz 2025</span></div>
     </aside>
@@ -378,46 +378,37 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: 14px; }
     </article>
 
     <!-- CogAIt -->
-    <article class="glass project">
+    <article id="cogait" class="glass project" style="scroll-margin-top:100px">
       <div class="p-head">
         <div class="logo-row">
           <img src="assets/cogait-logo.jpg" width="72" height="72" alt="CogAIt logo">
           <div>
-            <h3>CogAIt: a Socratic multi-agent tutor</h3>
-            <div class="sub">React · Convex · Node.js · Gemini · Groq · Cloud Run</div>
+            <h3>CogAIt · AI tutoring and classroom analytics</h3>
+            <div class="sub">React · TypeScript · Convex · Node.js · Gemini</div>
           </div>
         </div>
         <span class="ribbon blue">Agentic AI</span>
       </div>
       <div class="p-body">
         <div style="display:grid;gap:16px">
-          <p>A tutor for JEE and NEET students that is built not to give answers. It asks questions, raises the level of help one step at a time, and measures how independently each student is thinking.</p>
+          <p>Can a student solve a similar problem with less help next time? I built CogAIt to track that change from the first attempt through guided practice and a follow-up assignment.</p>
           <ul>
-            <li>8 orchestrated agents: tutor, analyst, content, mastery, ingestion, cohort, recommendation and judge.</li>
-            <li>Guardrails: a think-first gate, a rate-limited proxy, and a judge agent that audits replies for leaked answers.</li>
-            <li>Every reply is checked; a leaking reply is regenerated up to 3 times, then replaced with a safe question. Validated with 10 runtime-invariant test suites and a live stress test.</li>
+            <li><strong>Students</strong> try a problem before asking for a hint. They can review missed questions in Analytics chat or plan a private practice session.</li>
+            <li><strong>Lecturers</strong> see where a class struggled, assign targeted questions and compare results across attempts.</li>
+            <li><strong>Administrators</strong> can compare accuracy trends across classrooms and spot topics that need attention.</li>
           </ul>
-          <div class="links"><a href="https://cog-ai-t.vercel.app">Live app ↗</a><a href="https://github.com/mohanreddythippireddy14-cell/CogAIt">Code ↗</a></div>
+          <div class="links"><a href="/repo6/">Try the classroom simulator ↗</a><a href="https://github.com/mohanreddythippireddy14-cell/CogAIt">Original prototype code ↗</a></div>
         </div>
         <div style="display:grid;gap:14px">
-          <span class="eyebrow">Help escalates one level at a time</span>
+          <span class="eyebrow">How the tutor adapts its hints</span>
           <div class="ladder">
-            <div><b>1</b><span>Audit: one open question</span></div>
-            <div><b>2</b><span>Socratic: expose the gap</span></div>
-            <div><b>3</b><span>Instruction: name a concept, as a question</span></div>
-            <div><b>4</b><span>Deep assist: one concrete next step</span></div>
+            <div><b>1</b><span>Ask about the first attempt</span></div>
+            <div><b>2</b><span>Probe a gap in reasoning</span></div>
+            <div><b>3</b><span>Point to a concept</span></div>
+            <div><b>4</b><span>Suggest one next step</span></div>
           </div>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Rule</th><th>What it stops</th></tr></thead>
-              <tbody>
-                <tr><td>Answer-leak validator</td><td>Final values, worked solutions, "yes, that's correct"</td></tr>
-                <tr><td>Rate limit</td><td>5 requests per 5 minutes, 30 s apart</td></tr>
-                <tr><td>Input checks</td><td>"Just give me the answer", PII, prompt injection</td></tr>
-                <tr><td>Exam integrity</td><td>Tab switches and copy/paste, auto-submit after 5</td></tr>
-              </tbody>
-            </table>
-          </div>
+          <p><strong>Example from physics</strong></p>
+          <p>A student says a ball stops at the top of its arc. The tutor asks, “Which part of its velocity becomes zero?” A later question checks whether the student can separate horizontal and vertical motion on their own.</p>
         </div>
       </div>
     </article>
