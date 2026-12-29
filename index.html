@@ -198,6 +198,12 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: 14px; }
 .cogait-feature .links { gap:6px 16px; font-size:14px; }
 .cogait-feature a:hover { text-decoration:underline; }
 #cogait .demo { justify-self:start; }
+#papers { padding-block: 32px 16px; scroll-margin-top: 60px; }
+#papers h2 { font-size: clamp(24px, 3vw, 34px); line-height: 1.2; text-wrap: balance; }
+#papers p { margin: 0; }
+#papers .p-head { align-items: center; }
+.paper-link { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; background: var(--indigo); color: white; border-radius: 14px; font-weight: 700; text-decoration: none; font-size: 15px; }
+.paper-link:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -234,6 +240,7 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: 14px; }
       </div>
     </div>
     <aside class="glass stats rise d2" aria-label="Highlights">
+      <a class="paper-link" href="#papers">Paper accepted · AAAI-27 AIMedHealth Bridge <span aria-hidden="true">↓</span></a>
       <div class="stat"><strong>3rd</strong><span>globally (team), STIR 2026, MICCAI EndoVis</span></div>
       <div class="stat"><strong>10+</strong><span>point trackers benchmarked under a 200 ms budget</span></div>
       <div class="stat"><strong>3</strong><span>CogAIt dashboards for students, lecturers and administrators</span></div>
@@ -251,6 +258,19 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: 14px; }
       <div class="foot"><span>CGPA 8.44</span><span>JEE 99.363 percentile</span><span>2nd nationally, Strategy Wiz 2025</span></div>
     </aside>
   </header>
+
+  <section id="papers" aria-labelledby="paper-title">
+    <article class="glass project">
+      <div class="p-head">
+        <span class="eyebrow">Research papers · AAAI-27</span>
+        <span class="ribbon teal">Accepted for poster presentation</span>
+      </div>
+      <h2 id="paper-title">Do Local Fixes Stay Local? Measuring Cross-Point Spillover in a Jointly Processed Surgical Point Tracker</h2>
+      <p><strong>Thippireddy Mohan Reddy</strong>, Mayank Anand, Andrew Melnik, Priya Shukla, Gora Chand Nandi</p>
+      <p>When a surgeon adjusts one landmark in a video, can that change how the software tracks other landmarks? We tested LiteTracker on 96 surgical video clips from STIR. In 33 of 752 tests, changing the motion assumption for one landmark caused another to miss its target in the final frame. Checking only the edited landmark would have missed 31 of those 33 cases.</p>
+      <p class="muted"><strong>3rd AI for Medicine and Healthcare Bridge Program (AIMedHealth) at AAAI-27</strong><br>February 16–17, 2027 · Montréal, Canada</p>
+    </article>
+  </section>
 
   <section id="research">
     <div class="sec-head">
